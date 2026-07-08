@@ -3,7 +3,7 @@ import requests
 import urllib.parse
 
 # --- PENGATURAN HALAMAN WEB ---
-st.set_page_config(page_title="PancaSakti-Proofreader", layout="wide")
+st.set_page_config(page_title="PancaSakti-Proofreader", page_icon="logo_kampus.png", layout="wide")
 
 # --- MENAMPILKAN LOGO DI KIRI ATAS ---
 col_logo, col_kosong = st.columns([1, 8])
